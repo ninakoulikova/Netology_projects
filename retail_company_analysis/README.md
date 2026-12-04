@@ -18,8 +18,6 @@
 
 ## Материалы
 
-- [Интерактивный дашборд](https://datastudio.google.com/open/1Z6J1Wfg13vQceekF17LPSYJC043hFfWc)
 - [Ноутбук с анализом](./Dashboard.ipynb)
 - [Презентация проекта](./Dashboard%20for%20Retail%20Company.pptx)
 
-Для повторного запуска ноутбука нужен файл `Data Sample (AIC-1)_NK - Online Retail.csv`, которого нет в репозитории.
